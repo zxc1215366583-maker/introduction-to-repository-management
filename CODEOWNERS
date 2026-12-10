@@ -1,0 +1,13 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @zxc1215366583-maker
+/src/backend/database.py      @zxc1215366583-maker
+/src/backend/routers/auth.py  @zxc1215366583-maker
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @zxc1215366583-maker
+
+
+
+
+
+
